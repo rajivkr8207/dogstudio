@@ -1,0 +1,19 @@
+@import "tailwindcss";
+*{
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background-color: rgb(32, 32, 32);
+}
+main{
+  position: relative;
+}
+section {
+  position: relative;
+  min-height: 100vh;
+  border: 1px solid white;
+  z-index: 2;
+}
